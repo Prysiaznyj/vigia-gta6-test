@@ -2535,9 +2535,9 @@
     "calculadoEm": "2026-11-27T00:21:23+00:00"
   },
   "UCoIiiHof6BJ85PLuLkuxuhw": {
-    "medianViews": 2188227,
+    "medianViews": 2405526,
     "amostra": 15,
-    "calculadoEm": "2026-12-03T17:55:10+00:00"
+    "calculadoEm": "2026-12-05T06:30:53+00:00"
   },
   "UC0tVPP2WGBUh1r9cpYkPQQw": {
     "medianViews": 62297,
@@ -2818,5 +2818,10 @@
     "medianViews": 20775,
     "amostra": 15,
     "calculadoEm": "2026-12-04T20:26:46+00:00"
+  },
+  "UC_hRRTvm7rGqfIr0W-mc9zA": {
+    "medianViews": 196812,
+    "amostra": 15,
+    "calculadoEm": "2026-12-05T06:30:54+00:00"
   }
 }
