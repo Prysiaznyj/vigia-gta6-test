@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:31:54+00:00",
+  "updated": "2026-12-05T16:53:16+00:00",
   "items": [
     {
       "cat": "curiosidade",
@@ -156,6 +156,21 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "longo",
+      "channelId": "UCmkpamA3VzxnbJuUAY8vMEw",
+      "outlier": true,
+      "date": "04/12/2026",
+      "publishedAt": "2026-12-04T02:54:45+00:00",
+      "headline": "TOP 10 Biggest Vehicles you can Steal &amp; Drive in GTA 6",
+      "desc": "GTA 6 colossal cargo ships, massive planes, and vehicles you can find and steal! Other Videos▽ Poppy Playtime ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('TOP 10 Biggest Vehicles you can Steal &amp; Drive in GTA 6') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=H9PFD27cn7I"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "longo",
       "channelId": "UC36MGPfPwOWafAXauiV4LdA",
       "outlier": true,
       "date": "03/12/2026",
@@ -290,16 +305,16 @@
       "cat": "viral",
       "tagLabel": "Viral",
       "source": "youtube",
-      "videoType": "longo",
-      "channelId": "UCQeRaTukNYft1_6AZPACnog",
+      "videoType": "curto",
+      "channelId": "UCQM6iYUQVKg2vrdw--DOaGQ",
       "outlier": true,
-      "date": "21/11/2026",
-      "publishedAt": "2026-11-21T11:47:54+00:00",
-      "headline": "The GTA 6 backlash is getting out of hand..",
-      "desc": "Asmongold reacts to https://www.youtube.com/watch?v=Fas_kIkCHSI ▻ Asmongold's Twitch: https://www.twitch.tv/zackrawrr ...",
+      "date": "05/12/2026",
+      "publishedAt": "2026-12-05T15:04:59+00:00",
+      "headline": "🔴LIVE - EPISODE 9 : GTA 6 !",
+      "desc": "feekzofficial. . Instagram : / a.shafiqamir Facebook Page : / feekzofficial / @feekz_official For Business : feekzisfreak@gmail.com ...",
       "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('The GTA 6 backlash is getting out of hand..') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=4RqYHJmmmuw"
+      "hook": "Mostra o clipe/post que tá bombando ('🔴LIVE - EPISODE 9 : GTA 6 !') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=_PzDjY3h4YQ"
     },
     {
       "cat": "viral",
@@ -435,21 +450,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('This GTA 6 Setting Can Make Driving Feel SO Much Better! #gta6 #gaming') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=H7jkf7d_FRs"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCBS4sjbGJIcclT-Y6i_Jzkg",
-      "outlier": true,
-      "date": "30/11/2026",
-      "publishedAt": "2026-11-30T19:32:24+00:00",
-      "headline": "What Happens If You Crouch in a Pool in GTA 6?",
-      "desc": "What happens when GTA characters crouch underwater in swimming pools? We tested this in every GTA game, from GTA 3 to ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('What Happens If You Crouch in a Pool in GTA 6?') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=woIDhjsv4NM"
     },
     {
       "cat": "lancamento",
@@ -841,6 +841,36 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "longo",
+      "channelId": "UCQeRaTukNYft1_6AZPACnog",
+      "outlier": true,
+      "date": "21/11/2026",
+      "publishedAt": "2026-11-21T11:47:54+00:00",
+      "headline": "The GTA 6 backlash is getting out of hand..",
+      "desc": "Asmongold reacts to https://www.youtube.com/watch?v=Fas_kIkCHSI ▻ Asmongold's Twitch: https://www.twitch.tv/zackrawrr ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('The GTA 6 backlash is getting out of hand..') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=4RqYHJmmmuw"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "curto",
+      "channelId": "UCBS4sjbGJIcclT-Y6i_Jzkg",
+      "outlier": true,
+      "date": "30/11/2026",
+      "publishedAt": "2026-11-30T19:32:24+00:00",
+      "headline": "What Happens If You Crouch in a Pool in GTA 6?",
+      "desc": "What happens when GTA characters crouch underwater in swimming pools? We tested this in every GTA game, from GTA 3 to ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('What Happens If You Crouch in a Pool in GTA 6?') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=woIDhjsv4NM"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "longo",
       "channelId": "UCWsDFcIhY2DBi3GB5uykGXA",
       "outlier": true,
       "date": "20/11/2026",
@@ -865,36 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('GTA 6 | DÍA 1 MODO HISTORIA (31% COMPLETADO) PRIMER DIRECTO OFICIAL - DjMaRiiO') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=biUVW6Q0f2g"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCSGXaH0_-k4d2AM69ZG0EFg",
-      "outlier": true,
-      "date": "29/11/2026",
-      "publishedAt": "2026-11-29T21:28:24+00:00",
-      "headline": "💵 WHO IS THE RICHEST GTA 6 CHARACTER? | $16,000 CHALLENGE! #shorts #gta6",
-      "desc": "NEW EPISODE! Three GTA 6 characters. $16000 each. But be careful! Every falling domino cube means losing $1000! Who ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('💵 WHO IS THE RICHEST GTA 6 CHARACTER? | $16,000 CHALLENGE! #shorts #gta6') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=aUXUVT1zBvg"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCg0aloZk589SKIXxKBn_Edg",
-      "outlier": true,
-      "date": "29/11/2026",
-      "publishedAt": "2026-11-29T21:00:34+00:00",
-      "headline": "POV: GTA 6 Cops React To Your Wanted Level...",
-      "desc": "POV: GTA 6 Cops React To Your Wanted Level... Welcome to Unknown Smug — home of basketball skits, NBA comedy, gaming ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('POV: GTA 6 Cops React To Your Wanted Level...') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=R0iFF56BtE4"
     }
   ]
 }
