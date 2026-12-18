@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:21:10+00:00",
+  "updated": "2026-12-18T04:24:16+00:00",
   "items": [
     {
       "cat": "curiosidade",
@@ -156,6 +156,36 @@
       "tagLabel": "Viral",
       "source": "youtube",
       "videoType": "longo",
+      "channelId": "UC72PuhDwKtZ5MikpGNhPAtA",
+      "outlier": true,
+      "date": "02/12/2026",
+      "publishedAt": "2026-12-02T11:22:10+00:00",
+      "headline": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
+      "desc": "Go to https://hostinger.com/TGG and use code TGG for 10% off! Follow me on Twitter/X: https://twitter.com/TGGonYT Twitch: ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=FX7_uHFsslM"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "longo",
+      "channelId": "UCWKtHaeXVzUscYGcm0hEunw",
+      "outlier": true,
+      "date": "25/11/2026",
+      "publishedAt": "2026-11-25T20:01:35+00:00",
+      "headline": "GTA 6 #16 - Maluquices Nos Trabalhos!!!",
+      "desc": "Vídeo de série de gameplay do jogo Grand Theft Auto VI, o game mais aguardado de todos os tempos. GTA 6 está saindo para ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('GTA 6 #16 - Maluquices Nos Trabalhos!!!') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=D5f9uq2C3oY"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
+      "videoType": "longo",
       "channelId": "UCcTa20zpKM6CkcvocFXVe6A",
       "outlier": true,
       "date": "16/12/2026",
@@ -270,36 +300,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('TOP 10 Biggest Vehicles you can Steal &amp; Drive in GTA 6') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=H9PFD27cn7I"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "longo",
-      "channelId": "UC36MGPfPwOWafAXauiV4LdA",
-      "outlier": true,
-      "date": "03/12/2026",
-      "publishedAt": "2026-12-03T22:00:10+00:00",
-      "headline": "GTA 6 - Rockstar&#39;s Singleplayer Expansion DLC Plans &amp; Cut Content",
-      "desc": "GTA 6 Singleplayer Playlist: https://www.youtube.com/playlist?list=PLI23knvHpabg Vlog channel: ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('GTA 6 - Rockstar&#39;s Singleplayer Expansion DLC Plans &amp; Cut Content') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=3m5VwWMXhfA"
-    },
-    {
-      "cat": "lancamento",
-      "tagLabel": "Lançamento",
-      "source": "youtube",
-      "videoType": "longo",
-      "channelId": "UC6C1dyHHOMVIBAze8dWfqCw",
-      "outlier": true,
-      "date": "23/10/2026",
-      "publishedAt": "2026-10-23T15:24:39+00:00",
-      "headline": "Kurz vor Release sieht GTA 6 plötzlich ganz anders aus!",
-      "desc": "Spiele für Steam, Uplay und Co. jetzt digital bei Gamesplanet.com kaufen: http://bit.ly/2of1MR0 (WERBUNG*) Der Launch Trailer ...",
-      "signal": 5,
-      "hook": "Abre direto com 'Kurz vor Release sieht GTA 6 plötzlich ganz anders aus!' e mostra a fonte na tela — bom gancho de atualização de linha do tempo.",
-      "url": "https://youtube.com/watch?v=d_2mHTSaYRs"
     },
     {
       "cat": "viral",
@@ -450,6 +450,21 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('GTA 6 Has the Most Disgusting Robbery Method #gaming') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=Kz8f3QGcZ-w"
+    },
+    {
+      "cat": "lancamento",
+      "tagLabel": "Lançamento",
+      "source": "youtube",
+      "videoType": "longo",
+      "channelId": "UC6C1dyHHOMVIBAze8dWfqCw",
+      "outlier": true,
+      "date": "23/10/2026",
+      "publishedAt": "2026-10-23T15:24:39+00:00",
+      "headline": "Kurz vor Release sieht GTA 6 plötzlich ganz anders aus!",
+      "desc": "Spiele für Steam, Uplay und Co. jetzt digital bei Gamesplanet.com kaufen: http://bit.ly/2of1MR0 (WERBUNG*) Der Launch Trailer ...",
+      "signal": 5,
+      "hook": "Abre direto com 'Kurz vor Release sieht GTA 6 plötzlich ganz anders aus!' e mostra a fonte na tela — bom gancho de atualização de linha do tempo.",
+      "url": "https://youtube.com/watch?v=d_2mHTSaYRs"
     },
     {
       "cat": "lancamento",
@@ -840,6 +855,21 @@
       "cat": "viral",
       "tagLabel": "Viral",
       "source": "youtube",
+      "videoType": "longo",
+      "channelId": "UC36MGPfPwOWafAXauiV4LdA",
+      "outlier": true,
+      "date": "03/12/2026",
+      "publishedAt": "2026-12-03T22:00:10+00:00",
+      "headline": "GTA 6 - Rockstar&#39;s Singleplayer Expansion DLC Plans &amp; Cut Content",
+      "desc": "GTA 6 Singleplayer Playlist: https://www.youtube.com/playlist?list=PLI23knvHpabg Vlog channel: ...",
+      "signal": 5,
+      "hook": "Mostra o clipe/post que tá bombando ('GTA 6 - Rockstar&#39;s Singleplayer Expansion DLC Plans &amp; Cut Content') e reage em cima — aproveita o algoritmo já aquecido.",
+      "url": "https://youtube.com/watch?v=3m5VwWMXhfA"
+    },
+    {
+      "cat": "viral",
+      "tagLabel": "Viral",
+      "source": "youtube",
       "videoType": "curto",
       "channelId": "UC5HcphKzWMgokI8ZR9czYxA",
       "outlier": true,
@@ -865,36 +895,6 @@
       "signal": 5,
       "hook": "Mostra o clipe/post que tá bombando ('Jason Is Absolutely Merciless 💀 GTA 6') e reage em cima — aproveita o algoritmo já aquecido.",
       "url": "https://youtube.com/watch?v=qXuB4U71piQ"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "curto",
-      "channelId": "UCK-avue1BoNBMXtrracjySQ",
-      "outlier": true,
-      "date": "14/12/2026",
-      "publishedAt": "2026-12-14T12:59:42+00:00",
-      "headline": "Manni so funny 🤣 #lucia #gta6 #mannilperez #gta #meme",
-      "desc": "Lucia's laugh in GTA 6 vs REAL LIFE! The resemblance is hilarious! From The Game Awards to GTA 6 cutscenes and a ...",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('Manni so funny 🤣 #lucia #gta6 #mannilperez #gta #meme') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=fjqQMqWuDCk"
-    },
-    {
-      "cat": "viral",
-      "tagLabel": "Viral",
-      "source": "youtube",
-      "videoType": "longo",
-      "channelId": "UCoOq2zscvS3lkzoxlw1FdUw",
-      "outlier": true,
-      "date": "03/12/2026",
-      "publishedAt": "2026-12-03T17:40:18+00:00",
-      "headline": "Is the GTA 6 collapse already here?",
-      "desc": "New exclusive GTA video here: https://youtu.be/OhN-RYcuIjA?si=qYW6Y3IPWSgdslhx.",
-      "signal": 5,
-      "hook": "Mostra o clipe/post que tá bombando ('Is the GTA 6 collapse already here?') e reage em cima — aproveita o algoritmo já aquecido.",
-      "url": "https://youtube.com/watch?v=d4_-kokbp-A"
     }
   ]
 }
