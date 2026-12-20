@@ -905,9 +905,9 @@
     "calculadoEm": "2026-09-07T22:35:19+00:00"
   },
   "UCi1Tln5CFg1yExpz8djyxjA": {
-    "medianViews": 569626,
+    "medianViews": 273030,
     "amostra": 15,
-    "calculadoEm": "2026-12-14T06:08:37+00:00"
+    "calculadoEm": "2026-12-20T16:57:39+00:00"
   },
   "UCHyMNXj5l7eTTQefXzT3MdQ": {
     "medianViews": 6139900,
@@ -1800,9 +1800,9 @@
     "calculadoEm": "2026-10-12T17:28:40+00:00"
   },
   "UCWKtHaeXVzUscYGcm0hEunw": {
-    "medianViews": 44289,
+    "medianViews": 41420,
     "amostra": 15,
-    "calculadoEm": "2026-12-19T13:54:02+00:00"
+    "calculadoEm": "2026-12-20T16:57:21+00:00"
   },
   "UCllrNHuI9bR0-UQfKwQgviA": {
     "medianViews": 20753,
@@ -2690,9 +2690,9 @@
     "calculadoEm": "2026-11-29T22:31:27+00:00"
   },
   "UCYqQsEz5eNdE0Fo3QVe7vnw": {
-    "medianViews": 256020,
+    "medianViews": 1870066,
     "amostra": 15,
-    "calculadoEm": "2026-11-29T22:31:28+00:00"
+    "calculadoEm": "2026-12-20T16:57:40+00:00"
   },
   "UCDwhsmzFDLc5hOB6SUglAjg": {
     "medianViews": 6514264,
@@ -3235,14 +3235,14 @@
     "calculadoEm": "2026-12-20T10:00:18+00:00"
   },
   "UCgaJKC6NVQfGJKoLef26DWg": {
-    "medianViews": 1460401,
+    "medianViews": 614310,
     "amostra": 15,
-    "calculadoEm": "2026-12-19T13:54:14+00:00"
+    "calculadoEm": "2026-12-20T16:57:38+00:00"
   },
   "UCWTFQOe3OfxNSWiXD-q764Q": {
-    "medianViews": 47564,
+    "medianViews": 30565,
     "amostra": 15,
-    "calculadoEm": "2026-12-19T13:54:14+00:00"
+    "calculadoEm": "2026-12-20T16:57:22+00:00"
   },
   "UCA7-xaWn4umPyfCwQOmHdnQ": {
     "medianViews": 196416,
@@ -3258,5 +3258,20 @@
     "medianViews": 55504,
     "amostra": 15,
     "calculadoEm": "2026-12-20T10:00:29+00:00"
+  },
+  "UCHk_d5rRpoBAWsq7s2Uwk0w": {
+    "medianViews": 126209,
+    "amostra": 15,
+    "calculadoEm": "2026-12-20T16:57:37+00:00"
+  },
+  "UC90U9RJRrI9CgIy1xdy_0EQ": {
+    "medianViews": 2254900,
+    "amostra": 15,
+    "calculadoEm": "2026-12-20T16:57:38+00:00"
+  },
+  "UCaPjnCbUeOjlHkpuFrpabig": {
+    "medianViews": 699363,
+    "amostra": 15,
+    "calculadoEm": "2026-12-20T16:57:39+00:00"
   }
 }
